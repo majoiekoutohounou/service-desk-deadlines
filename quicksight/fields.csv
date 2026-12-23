@@ -1,0 +1,15 @@
+field,show,type,description_for_the_ai,synonyms
+incident_id,hide,Text,Key. Use only inside COUNT.,
+opened_at,show,Date,Date and time the incident was opened.,created; reported; start
+opened_month,show,Text,Month of opening as YYYY-MM.,month; period; trend
+priority,show,Text,Critical or High or Moderate or Low.,severity; urgency; importance
+team,show,Text,Last team in charge. Anonymised. 'Not recorded' means unknown.,group; assignment group; resolver group; squad
+category,show,Text,Type of service. Anonymised.,topic; service; type
+transfers,show,Integer,Times the incident changed team. MEDIAN or bands.,reassignments; handovers; bounces
+transfer_band,show,Text,0 or 1 or 2 or 3 or more transfers.,number of transfers; ping-pong
+waited_for_user,show,Text,Yes if the incident waited for the user at least once.,pending; on hold; awaiting user
+reopened,show,Text,Yes if the user refused the solution at least once.,reopen; not fixed
+hours_to_resolve,show,Decimal,Hours from opening to resolution including nights and weekends. MEDIAN.,duration; resolution time; delay; MTTR
+open_after_72h,show,Integer,1 if still unresolved after 72 hours. SUM gives a count.,ageing; old incidents; at risk
+missed_deadline,show,Integer,1 if the deadline was missed. SUM gives a count.,SLA breach; late; overdue; out of SLA
+mass_closure,show,Integer,1 if closed in bulk on 24 March 2016. Excluded by default.,bulk closure; batch

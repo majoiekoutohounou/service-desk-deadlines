@@ -1,0 +1,121 @@
+{
+  "events": 141712,
+  "incidents": 24918,
+  "missed_pct": {
+    "counting_rows": 6.5,
+    "counting_incidents": 36.6,
+    "without_mass_closure": 30.2
+  },
+  "mass_closure": {
+    "incidents": 3112,
+    "missed_pct": 80.9,
+    "resolved_in_24h_missed_pct": 70.7,
+    "same_group_normal_days_missed_pct": 0.8
+  },
+  "flag_set_at_closing_pct": 99.3,
+  "normal_incidents": 21806,
+  "missing_resolution_time": 1339,
+  "by_priority": {
+    "Critical": {
+      "incidents": 263,
+      "missed_pct": 98.1
+    },
+    "High": {
+      "incidents": 357,
+      "missed_pct": 99.4
+    },
+    "Low": {
+      "incidents": 631,
+      "missed_pct": 13.8
+    },
+    "Moderate": {
+      "incidents": 20555,
+      "missed_pct": 28.7
+    }
+  },
+  "by_transfers": {
+    "0": {
+      "incidents": 12173,
+      "missed_pct": 15.7
+    },
+    "1": {
+      "incidents": 5331,
+      "missed_pct": 36.0
+    },
+    "2": {
+      "incidents": 1921,
+      "missed_pct": 55.0
+    },
+    "3 or more": {
+      "incidents": 2381,
+      "missed_pct": 71.8
+    }
+  },
+  "by_waiting": {
+    "No": {
+      "incidents": 17115,
+      "missed_pct": 20.1
+    },
+    "Yes": {
+      "incidents": 4691,
+      "missed_pct": 67.4
+    }
+  },
+  "urgent_resolved_in_4h": {
+    "incidents": 113,
+    "missed_pct": 95.6
+  },
+  "alert_choice_before_may": {
+    "24": {
+      "alerts": 6487,
+      "share_of_incidents": 51.5,
+      "alerts_that_end_missed": 66.1,
+      "missed_that_were_alerted": 98.2
+    },
+    "48": {
+      "alerts": 5579,
+      "share_of_incidents": 44.3,
+      "alerts_that_end_missed": 76.7,
+      "missed_that_were_alerted": 98.0
+    },
+    "72": {
+      "alerts": 4978,
+      "share_of_incidents": 39.5,
+      "alerts_that_end_missed": 85.8,
+      "missed_that_were_alerted": 97.8
+    },
+    "96": {
+      "alerts": 4545,
+      "share_of_incidents": 36.1,
+      "alerts_that_end_missed": 92.6,
+      "missed_that_were_alerted": 96.4
+    }
+  },
+  "alert_test_in_may": {
+    "24": {
+      "alerts": 2510,
+      "share_of_incidents": 35.9,
+      "alerts_that_end_missed": 59.0,
+      "missed_that_were_alerted": 99.8
+    },
+    "48": {
+      "alerts": 2062,
+      "share_of_incidents": 29.5,
+      "alerts_that_end_missed": 71.8,
+      "missed_that_were_alerted": 99.7
+    },
+    "72": {
+      "alerts": 1792,
+      "share_of_incidents": 25.6,
+      "alerts_that_end_missed": 82.6,
+      "missed_that_were_alerted": 99.7
+    },
+    "96": {
+      "alerts": 1596,
+      "share_of_incidents": 22.8,
+      "alerts_that_end_missed": 91.5,
+      "missed_that_were_alerted": 98.5
+    }
+  },
+  "median_hours": 18.6
+}
